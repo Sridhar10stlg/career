@@ -31,6 +31,9 @@ Approach:
 Repeat the list twice with the * operator, which returns a new list
 containing nums followed by nums.
 
+The second solution points ans at nums and returns nums + ans, which
+also builds a new list containing nums followed by nums.
+
 Complexity:
 Time: O(n)
 Space: O(n)
@@ -44,3 +47,9 @@ from typing import List
 class Solution:
     def getConcatenation(self, nums: List[int]) -> List[int]:
         return nums * 2
+
+class Solution:
+    def getConcatenation(self, nums: List[int]) -> List[int]:
+        n = len(nums)
+        ans = nums
+        return nums + ans
