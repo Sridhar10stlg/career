@@ -1,6 +1,6 @@
 # 03 — Technical Learning Plan
 
-> Deep tracks for Python · SQL · Data Engineering · GoLang · AI Engineering.
+> Deep tracks for Python · SQL · Data Engineering · Rust · AI Engineering.
 > Rule for all tracks: **build something with each concept.** Reading without building = forgetting.
 
 ---
@@ -128,32 +128,32 @@ You have real experience here — this track is about **depth, scale, and rigor*
 
 ---
 
-## Track 4: GoLang (absolute beginner — deliberate, Year 1+)
+## Track 4: Rust (absolute beginner — deliberate, Year 1+)
 
-> Why Go: it teaches you *systems thinking, concurrency done right, and explicitness* — the antidote to LLM-leaning Python habits. It's also valued for infra/platform/backend roles. Keep it *small and real*; don't let it crowd out fundamentals.
+> Why Rust: it forces you to understand *memory, ownership, types and concurrency* — the antidote to LLM-leaning Python habits. Much of the modern data stack is built with it (Polars, delta-rs, DataFusion), and you can use it to speed up Python. It has a steeper learning curve than most languages, so keep it *small and real*; don't let it crowd out fundamentals.
 
 ### Learning order
-1. **Syntax & types:** variables, structs, slices, maps, functions, pointers (Go forces you to understand pointers — good).
-2. **Idioms:** error handling (`error` values, not exceptions), interfaces (implicit), composition.
-3. **Concurrency (Go's superpower):** goroutines, channels, `select`, `sync` (WaitGroup, Mutex), context.
-4. **Tooling:** modules, testing (`testing` pkg, table-driven tests), `go fmt`, benchmarks.
-5. **Std lib:** `net/http`, `encoding/json`, `io`.
+1. **Syntax & types:** variables and mutability, structs, enums, `match`, `Vec`, `HashMap`, functions.
+2. **Ownership (the core idea):** moves, borrowing, references, slices, `String` vs `&str`, basic lifetimes.
+3. **Idioms:** `Option`/`Result` and `?` (errors are values, not exceptions), traits, generics, iterators and closures.
+4. **Concurrency:** threads, channels, `Arc`/`Mutex`, `Send`/`Sync`, then `async`/`await` with Tokio.
+5. **Tooling & crates:** `cargo`, built-in tests, `rustfmt`, `clippy`; `clap`, `serde`, `axum`.
 
 ### Projects (in order)
-- **G1:** CLI tool — e.g., a log parser or a CSV→Parquet-ish transformer (mirrors your data world).
-- **G2:** Concurrent worker pool — fetch/process N things with goroutines + channels (this *is* the lesson).
-- **G3:** A small REST API service with tests (FastAPI's spiritual cousin).
-- **G4 (stretch):** A tiny high-throughput data ingestion service or a Kafka consumer in Go.
+- **R1:** CLI tool — e.g., a log parser or a CSV→Parquet transformer (mirrors your data world).
+- **R2:** Concurrent worker pool — process N things with threads + channels (this *is* the lesson).
+- **R3:** A small REST API service with tests (axum; FastAPI's spiritual cousin).
+- **R4 (stretch):** A Python extension written in Rust (PyO3 + maturin) that speeds up a slow step in a data pipeline.
 
 ### Milestones
-- Explain goroutines vs threads and channels vs locks.
-- Ship one Go service with table-driven tests.
+- Explain ownership and borrowing, and why the compiler rejects a data race.
+- Ship one Rust project with tests that passes `clippy` cleanly.
 
 ### Enterprise use cases (why it matters)
-- High-throughput data ingestion/edge services, CLIs/internal tooling, Kubernetes/cloud-native infra (most of it is Go), microservices where Python's GIL/latency hurts.
+- Fast data-processing engines and libraries, Python extensions for hot paths, CLIs/internal tooling, high-throughput ingestion services where latency and memory matter.
 
 ### Resources
-- *A Tour of Go* (official) → *Learn Go with Tests* (free, excellent, TDD-based — also fixes your testing gap) → *The Go Programming Language* (Donovan/Kernighan) for depth.
+- *The Rust Programming Language* ("the Book", free, official) → *Rustlings* (small exercises, do them alongside) → *Programming Rust* (Blandy/Orendorff/Tindall) for depth.
 
 ---
 
@@ -207,8 +207,8 @@ You have real experience here — this track is about **depth, scale, and rigor*
 |---|---|---|
 | Months 1–3 | Python (OOP/fundamentals), SQL (windows) | DSA (separate, daily) |
 | Months 4–6 | AI Engineering (RAG+eval), Spark depth | Python (testing/advanced) |
-| Months 7–12 | Data Eng (streaming, governance), Cloud | GoLang (start), System design |
-| Year 2 | Architecture, AI (agents/multi-agent), GoLang depth | Consulting |
+| Months 7–12 | Data Eng (streaming, governance), Cloud | Rust (start), System design |
+| Year 2 | Architecture, AI (agents/multi-agent), Rust depth | Consulting |
 | Year 3 | AI frontier, public artifacts | Maintenance of all |
 
 > Never run more than **2 deep tracks + DSA** at once. More than that and you'll finish none.

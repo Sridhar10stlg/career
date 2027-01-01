@@ -53,7 +53,7 @@ This gap — *real talent + fast title growth, but thin foundational depth* — 
 | Streaming (Kafka/Flink/Spark Structured Streaming) | Likely batch-heavy | Medium-High |
 | Data governance / lineage / contracts | Partial (MDM helps) | Medium |
 | Production AI/LLMOps (eval, guardrails, cost, latency) | Emerging | **High (your spike)** |
-| GoLang | Zero | Medium (deliberate, Year 1+) |
+| Rust | Zero | Medium (deliberate, Year 1+) |
 | Consulting / exec comms | Thin | Medium (Year 2 ramp) |
 | Writing/communicating publicly | Unknown | Medium-High |
 

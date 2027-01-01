@@ -99,19 +99,19 @@
 
 ---
 
-## MONTH 10 — Mar 2027 · *Cloud cert + GoLang kickoff*
-- **Main track:** Take the cloud cert. Then **start GoLang** ([03 §4](03-technical-learning-plan.md)): Tour of Go + Learn Go with Tests.
+## MONTH 10 — Mar 2027 · *Cloud cert + Rust kickoff*
+- **Main track:** Take the cloud cert. Then **start Rust** ([03 §4](03-technical-learning-plan.md)): the Rust Book + Rustlings.
 - **DSA:** Review/redo weak patterns; light volume (cert focus) — ~15 problems.
-- **Project:** Finish **P4**; start **Go G1** (CLI tool).
+- **Project:** Finish **P4**; start **Rust R1** (CLI tool).
 - **System design:** 2 designs.
-- **Milestone:** Cloud cert earned; P4 published; first Go program runs.
+- **Milestone:** Cloud cert earned; P4 published; first Rust program runs.
 
-## MONTH 11 — Apr 2027 · *Go concurrency + MCP project*
-- **Main track:** GoLang concurrency (goroutines/channels) + AI: MCP ([03 §5.3](03-technical-learning-plan.md)).
+## MONTH 11 — Apr 2027 · *Rust ownership & concurrency + MCP project*
+- **Main track:** Rust ownership, traits and concurrency (threads/channels) + AI: MCP ([03 §5.3](03-technical-learning-plan.md)).
 - **DSA:** Graphs advanced (union-find) + DP review — ~25 problems.
-- **Project:** **Go G2** (concurrent worker pool); start **mcp-data-server**.
+- **Project:** **Rust R2** (concurrent worker pool); start **mcp-data-server**.
 - **System design:** 1 data/AI design + HLD playbook update.
-- **Milestone:** Go concurrency understood (can explain goroutines vs threads); MCP server prototype.
+- **Milestone:** Rust ownership understood (can explain borrowing and safe concurrency); MCP server prototype.
 - **Blog post #4** (MCP for data engineers).
 
 ## MONTH 12 — May 2027 · *Consolidate + year-1 review*
@@ -119,7 +119,7 @@
 - **DSA:** Full review; timed mediums; **cumulative ~330**; identify weak spots.
 - **Project:** Ship **mcp-data-server**; polish GitHub profile (pin 4–6 repos); **Blog post #5**.
 - **System design:** Self-assess — can I lead a 45-min design? Do 1 mock.
-- **Milestone (end of Phase C / Year 1):** 4–5 strong repos, cloud cert, Go basics, 5 blogs, system-design competent.
+- **Milestone (end of Phase C / Year 1):** 4–5 strong repos, cloud cert, Rust basics, 5 blogs, system-design competent.
 - **ANNUAL CHECKPOINT (critical):**
   - Re-run full [01](01-assessment-and-gap-analysis.md) gap analysis.
   - Am I Senior-DE-level? Could I pass a screening loop?

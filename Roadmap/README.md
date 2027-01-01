@@ -27,7 +27,7 @@ This is not a document you read once. It is your operating system for the next 3
 | 00 | [How To Execute (Handbook)](00-how-to-execute.md) | **The "how."** Mechanics for DSA, projects, reading, system design, writing — start here |
 | 01 | [Assessment & Gap Analysis](01-assessment-and-gap-analysis.md) | Honest strengths/weaknesses, career risks, market position, gaps vs 5 target roles |
 | 02 | [Three-Year Roadmap](02-three-year-roadmap.md) | Phase-by-phase (3mo / 6mo / 12mo / Y2 / Y3): goals, skills, projects, books, certs, deliverables, outcomes |
-| 03 | [Technical Learning Plan](03-technical-learning-plan.md) | Deep tracks: Python, SQL, Data Engineering, GoLang, AI Engineering |
+| 03 | [Technical Learning Plan](03-technical-learning-plan.md) | Deep tracks: Python, SQL, Data Engineering, Rust, AI Engineering |
 | 04 | [Architecture Roadmap](04-architecture-roadmap.md) | Engineer → Solution Architect → Principal: skills, design, docs, leadership |
 | 05 | [Consulting Roadmap](05-consulting-roadmap.md) | Consulting mindset, discovery, stakeholders, exec comms, ROI, with exercises |
 | 06 | [MAANG Prep Plan](06-maang-prep.md) | DSA, system design, behavioral, coding, with a weekly schedule |

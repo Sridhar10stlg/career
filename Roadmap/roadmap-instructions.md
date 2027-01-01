@@ -89,7 +89,7 @@ Core:
 
 New Skill:
 
-* GoLang (Complete Beginner)
+* Rust (Complete Beginner)
 
 Architecture:
 
@@ -233,7 +233,7 @@ Create separate roadmaps for:
 * MDM
 * Metadata Management
 
-### GoLang
+### Rust
 
 Start from absolute beginner.
 

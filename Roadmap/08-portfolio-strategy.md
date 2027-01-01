@@ -24,7 +24,7 @@
 | **streaming-lakehouse** (P3) | Kafka → Structured Streaming → Delta → serving, with data contracts | DE scale | Phase C |
 | **architecture-playbook** (P4) | Your ADR/C4/design-doc templates + worked examples from P1–P3 | Architect signal | Phase C |
 | **mcp-data-server** | An MCP server exposing a data source + client; agentic integration | AI/agentic edge | Phase C |
-| **go-data-tooling** (G1–G4) | A Go CLI / concurrent worker / small service with tests | Polyglot + systems | Year 1+ |
+| **rust-data-tooling** (R1–R4) | A Rust CLI / concurrent worker / small service with tests | Polyglot + systems | Year 1+ |
 | **enterprise-agentic-reference-arch** (P6) | Full reference architecture: design doc + working slice + cost model + ROI narrative | Architect + consultant | Year 2 |
 
 > Don't build all at once. One flagship at a time, finished and polished, then the next.
@@ -93,7 +93,7 @@ Writing forces clarity, builds authority, and is itself interview prep. **Target
 | Phase A | P1 (flagship DE) | set up blog; 1 post |
 | Phase B | P2 (RAG+eval) | 2 posts (incl. the eval one) |
 | Phase C | P3, P4, MCP | 2–3 posts; polish GitHub profile |
-| Year 2 | P6 reference arch; Go repo | monthly posts; 1 talk |
+| Year 2 | P6 reference arch; Rust repo | monthly posts; 1 talk |
 | Year 3 | OSS contributions; thought-leadership series (P7) | series + talk; LinkedIn authority |
 
 ---

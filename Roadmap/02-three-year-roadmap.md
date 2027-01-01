@@ -86,25 +86,25 @@
 
 ## PHASE C — Next 12 Months (cumulative: Jun 2026 – Jun 2027)
 
-**Mission:** Architect-in-training. Distributed systems depth, real cloud architecture, GoLang kickoff, first architecture artifacts. Begin interview readiness.
+**Mission:** Architect-in-training. Distributed systems depth, real cloud architecture, Rust kickoff, first architecture artifacts. Begin interview readiness.
 
 ### Goals
 - DSA: comfortable with most mediums, some hards; can pass a screening round.
 - System design: can design data platforms + AI systems end-to-end with trade-offs.
 - Cloud: one cloud deep + certified.
-- Start GoLang (deliberate, small).
+- Start Rust (deliberate, small).
 - Produce architecture documents (ADRs, C4 diagrams) for your projects.
 
 ### Skills
 - Distributed systems: consistency models, consensus (intuition), partitioning, replication, idempotency, exactly-once.
 - Streaming: Kafka + Spark Structured Streaming (a real streaming project).
 - Architecture: C4 model, ADRs, NFRs, trade-off matrices.
-- GoLang: syntax → concurrency (goroutines/channels) → a small CLI/service.
+- Rust: syntax → ownership/borrowing → traits → concurrency → a small CLI/service.
 
 ### Projects
 - **P3 — Streaming + lakehouse pipeline** (Kafka → Structured Streaming → Delta → serving). Add data-quality contracts.
 - **P4 — Architecture portfolio doc**: take P1/P2/P3 and write proper architecture docs (C4 + ADRs + trade-offs). This is what architects actually produce.
-- **P5 (Go, small):** a Go CLI tool or a tiny high-throughput API — proof you can pick up a systems language.
+- **P5 (Rust, small):** a Rust CLI tool or a tiny high-throughput API — proof you can pick up a systems language.
 
 ### Books
 - Finish *DDIA*.
@@ -133,7 +133,7 @@
 - Lead an architecture/framework effort at Psiog (or drive one if not handed to you).
 - System design at strong-senior/staff interview level.
 - Begin consulting skills: discovery, stakeholder comms, ROI, exec storytelling.
-- Deepen GoLang to "can build a real service."
+- Deepen Rust to "can build a real service."
 - Run a full MAANG interview-prep cycle (DSA + design + behavioral).
 
 ### Skills
@@ -207,7 +207,7 @@
 ```
 PHASE A (Jun–Sep 2026)  [ ] DSA patterns  [ ] OOP  [ ] SQL windows  [ ] P1 shipped  [ ] log habit
 PHASE B (–Dec 2026)     [ ] DSA mediums   [ ] sys design basics  [ ] P2 (AI+eval)  [ ] 1st blog  [ ] DDIA started
-PHASE C (–Jun 2027)     [ ] distributed sys  [ ] streaming P3  [ ] cloud cert  [ ] Go P5  [ ] arch docs P4
+PHASE C (–Jun 2027)     [ ] distributed sys  [ ] streaming P3  [ ] cloud cert  [ ] Rust P5  [ ] arch docs P4
 YEAR 2  (–Jun 2028)     [ ] P6 ref arch  [ ] consulting basics  [ ] STAR bank  [ ] mocks  [ ] talk delivered
 YEAR 3  (–Jun 2029)     [ ] job search  [ ] thought leadership P7  [ ] offer/transition
 ```
